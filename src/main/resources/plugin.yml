@@ -1,0 +1,11 @@
+name: Secura2FA
+main: org.mrghtchannel.secura2fa.Secura2fa
+version: ${project.version}
+api-version: '1.21'
+author: mrghtchannel
+description: Mandatory two-factor authentication
+commands:
+  2fa:
+    description: Two-factor authentication
+    usage: /<command> [go] [code]
+    aliases: [twofa]
